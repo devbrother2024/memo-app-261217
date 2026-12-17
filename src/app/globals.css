@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/*
+ * CLAUDE.md의 디자인 토큰. 이름의 `/`를 `-`로 바꿔 쓴다.
+ *   surface/card  → bg-surface-card      var(--color-surface-card)
+ *   text/primary  → text-text-primary    var(--color-text-primary)
+ *   color/primary → bg-color-primary     var(--color-color-primary)
+ *   space/16      → p-space-16           var(--spacing-space-16)
+ *   radius/md     → rounded-md           var(--radius-md)
+ *   heading/xl    → text-heading-xl      var(--text-heading-xl)
+ */
+@theme static {
+  --color-color-primary: #3182f6;
+  --color-surface-page: #f2f4f6;
+  --color-surface-card: #ffffff;
+  --color-text-primary: #191f28;
+  --color-text-secondary: #4e5968;
+  --color-text-muted: #8b95a1;
+  --color-text-on-primary: #ffffff;
+  --color-border-default: #e5e8eb;
+  --color-label-blue: #3182f6;
+  --color-label-blue-soft: #e8f3ff;
+  --color-label-green: #12a150;
+  --color-label-green-soft: #e3f8ec;
+  --color-label-orange: #f76808;
+  --color-label-orange-soft: #fff1e5;
+  --color-label-pink: #e5397a;
+  --color-label-pink-soft: #ffeaf1;
+
+  --spacing-space-4: 4px;
+  --spacing-space-8: 8px;
+  --spacing-space-12: 12px;
+  --spacing-space-16: 16px;
+  --spacing-space-20: 20px;
+  --spacing-space-24: 24px;
+  --spacing-space-34: 34px;
+  --spacing-space-48: 48px;
+  --spacing-space-64: 64px;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  --text-heading-xl: 28px;
+  --text-heading-xl--font-weight: 700;
+  --text-heading-xl--line-height: 38px;
+  --text-heading-xl--letter-spacing: -0.8px;
+
+  --text-heading-lg: 26px;
+  --text-heading-lg--font-weight: 700;
+  --text-heading-lg--line-height: 36px;
+  --text-heading-lg--letter-spacing: -0.8px;
+
+  --text-title-lg: 20px;
+  --text-title-lg--font-weight: 700;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: -0.4px;
+
+  --text-title-md: 17px;
+  --text-title-md--font-weight: 700;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: -0.3px;
+
+  --text-label-md: 15px;
+  --text-label-md--font-weight: 700;
+  --text-label-md--line-height: 22px;
+  --text-label-md--letter-spacing: -0.2px;
+
+  --text-body-md: 16px;
+  --text-body-md--font-weight: 400;
+  --text-body-md--line-height: 28px;
+  --text-body-md--letter-spacing: -0.2px;
+
+  --text-body-sm: 14px;
+  --text-body-sm--font-weight: 400;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: -0.1px;
+
+  --text-caption-md: 15px;
+  --text-caption-md--font-weight: 500;
+  --text-caption-md--line-height: 22px;
+  --text-caption-md--letter-spacing: -0.2px;
+
+  --text-caption-sm: 13px;
+  --text-caption-sm--font-weight: 500;
+  --text-caption-sm--line-height: 18px;
+  --text-caption-sm--letter-spacing: 0px;
+
+  --text-button-md: 17px;
+  --text-button-md--font-weight: 700;
+  --text-button-md--line-height: 24px;
+  --text-button-md--letter-spacing: -0.2px;
+}
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-kr), sans-serif;
+}
+
+@layer theme {
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-color-primary: #4d94ff;
+      --color-surface-page: #101014;
+      --color-surface-card: #1c1c22;
+      --color-text-primary: #f1f3f5;
+      --color-text-secondary: #b3bac2;
+      --color-text-muted: #6e7783;
+      --color-text-on-primary: #ffffff;
+      --color-border-default: #2a2a33;
+      --color-label-blue: #6aa6ff;
+      --color-label-blue-soft: #1d2a40;
+      --color-label-green: #3ccb7f;
+      --color-label-green-soft: #17302a;
+      --color-label-orange: #ff9446;
+      --color-label-orange-soft: #3a2817;
+      --color-label-pink: #ff6fa2;
+      --color-label-pink-soft: #3b1d2a;
+    }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+
+  body {
+    @apply bg-surface-page font-sans text-body-md text-text-primary;
+  }
+}
