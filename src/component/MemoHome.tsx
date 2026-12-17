@@ -40,9 +40,12 @@ export function MemoHome() {
         <header className="flex flex-col gap-space-8 px-space-8">
           <p className="text-caption-md text-text-muted">{todayLabel()}</p>
           <h1 className="text-heading-xl text-text-primary">
-            오늘까지 메모를
+            You&apos;ve written
             <br />
-            <span className="text-color-primary">{memos.length}개</span> 남겼어요
+            <span className="text-color-primary">
+              {memos.length} {memos.length === 1 ? "memo" : "memos"}
+            </span>{" "}
+            so far
           </h1>
         </header>
         )}
